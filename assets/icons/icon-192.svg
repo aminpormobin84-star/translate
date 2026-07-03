@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-labelledby="title desc">
+  <title id="title">Yasi Translate 192 icon</title>
+  <desc id="desc">192 pixel luxury pink icon.</desc>
+  <defs>
+    <radialGradient id="g" cx="30%" cy="18%" r="80%">
+      <stop stop-color="#fff"/>
+      <stop offset="0.24" stop-color="#ffd2ec"/>
+      <stop offset="0.62" stop-color="#ff4fa3"/>
+      <stop offset="1" stop-color="#c62478"/>
+    </radialGradient>
+  </defs>
+  <rect width="192" height="192" rx="48" fill="url(#g)"/>
+  <path d="M49 46h28l20 35 21-35h27l-36 60v39H84v-39L49 46z" fill="#fff"/>
+  <circle cx="144" cy="50" r="9" fill="#fff" opacity="0.9"/>
+</svg>

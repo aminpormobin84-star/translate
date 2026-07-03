@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Yasi Translate maskable icon</title>
+  <desc id="desc">Maskable app icon with safe zone.</desc>
+  <defs>
+    <linearGradient id="g" x1="80" x2="432" y1="60" y2="452" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffcfeb"/>
+      <stop offset="0.45" stop-color="#ff4fa3"/>
+      <stop offset="1" stop-color="#9b1458"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#g)"/>
+  <circle cx="408" cy="112" r="38" fill="#fff" opacity="0.78"/>
+  <path d="M139 130h69l52 91 55-91h67l-91 151v93h-63v-93L139 130z" fill="#fff"/>
+</svg>

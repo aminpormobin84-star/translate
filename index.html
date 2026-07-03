@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="system">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Yasi Translate — Premium AI Translation</title>
+  <meta name="description" content="Yasi Translate is a premium glassmorphism AI translation web app with language detection, speech, history, favorites, dark mode, and offline support." />
+  <meta name="keywords" content="Yasi Translate, AI translator, translation app, language translation, glassmorphism translator, multilingual translator, Persian translator, English translator" />
+  <meta name="author" content="Yasi Translate" />
+  <meta name="theme-color" content="#ff4fa3" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://yasi-translate.github.io/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Yasi Translate — Premium AI Translation" />
+  <meta property="og:description" content="A luxury pink translation experience with language detection, speech, history, favorites, dark mode, and PWA support." />
+  <meta property="og:url" content="https://yasi-translate.github.io/" />
+  <meta property="og:image" content="https://yasi-translate.github.io/assets/images/og-image.svg" />
+  <meta property="og:site_name" content="Yasi Translate" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Yasi Translate — Premium AI Translation" />
+  <meta name="twitter:description" content="Premium AI translation with a luxury pink glassmorphism interface." />
+  <meta name="twitter:image" content="https://yasi-translate.github.io/assets/images/og-image.svg" />
+
+  <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./assets/icons/icon-192.svg" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#translator">Skip to translator</a>
+
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient-orb orb-one"></span>
+    <span class="ambient-orb orb-two"></span>
+    <span class="ambient-orb orb-three"></span>
+    <span class="ambient-orb orb-four"></span>
+  </div>
+
+  <div class="page-shell">
+    <header class="site-header glass-panel" role="banner">
+      <nav class="navbar" aria-label="Primary navigation">
+        <a class="brand" href="./index.html" aria-label="Yasi Translate home">
+          <img src="./assets/images/logo.svg" alt="Yasi Translate logo" width="44" height="44" loading="eager" />
+          <span class="brand-copy">
+            <strong>Yasi Translate</strong>
+            <small>Luxury AI Translation</small>
+          </span>
+        </a>
+
+        <div class="nav-actions" aria-label="Application controls">
+          <label class="sr-only" for="themePreference">Theme preference</label>
+          <select id="themePreference" class="premium-select compact-select" aria-label="Theme preference">
+            <option value="system">System</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+          <button id="themeToggle" class="icon-button" type="button" aria-label="Toggle dark mode" data-ripple>
+            <span class="icon-sun" aria-hidden="true">☀</span>
+            <span class="icon-moon" aria-hidden="true">☾</span>
+          </button>
+          <button id="installButton" class="ghost-button hidden" type="button" aria-label="Install Yasi Translate app" data-ripple>Install</button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" class="main-content" role="main">
+      <section class="hero-section" aria-labelledby="heroTitle">
+        <div class="hero-badge" aria-label="Premium static web application">
+          <span aria-hidden="true">✦</span>
+          Static • Fast • PWA Ready
+        </div>
+        <h1 id="heroTitle">Translate beautifully, instantly, and privately.</h1>
+        <p class="hero-text">Yasi Translate combines a luxury pink glass interface with practical translation tools, speech, history, favorites, and offline-first installation support.</p>
+      </section>
+
+      <section id="translator" class="translator-layout" aria-label="Translation workspace">
+        <article class="translator-card glass-panel" aria-labelledby="translatorTitle">
+          <div class="card-heading">
+            <div>
+              <p class="eyebrow">Premium workspace</p>
+              <h2 id="translatorTitle">AI Translation Studio</h2>
+            </div>
+            <div id="statusPill" class="status-pill" role="status" aria-live="polite">Ready</div>
+          </div>
+
+          <div class="translation-grid">
+            <section class="text-panel input-panel" aria-labelledby="sourceTitle">
+              <div class="panel-topbar">
+                <div>
+                  <h3 id="sourceTitle">Original text</h3>
+                  <span id="detectedBadge" class="detected-badge">Auto detect ready</span>
+                </div>
+                <label class="language-label" for="sourceLanguage">
+                  <span class="sr-only">Source language</span>
+                  <select id="sourceLanguage" class="premium-select" aria-label="Source language"></select>
+                </label>
+              </div>
+
+              <textarea id="inputText" class="translation-textarea" aria-label="Text to translate" placeholder="Type or paste text here…" rows="9" maxlength="5000" spellcheck="true"></textarea>
+
+              <div class="panel-footer">
+                <div class="counter-group" aria-live="polite">
+                  <span id="charCounter">0 / 5000 characters</span>
+                  <span aria-hidden="true">•</span>
+                  <span id="wordCounter">0 words</span>
+                </div>
+                <div class="mini-actions">
+                  <button id="speakInput" class="icon-button small" type="button" aria-label="Speak input text" data-ripple>🔊</button>
+                  <button id="clearButton" class="icon-button small" type="button" aria-label="Clear text" data-ripple>⌫</button>
+                </div>
+              </div>
+            </section>
+
+            <div class="swap-column" aria-hidden="false">
+              <button id="swapLanguages" class="swap-button" type="button" aria-label="Swap source and target languages" data-ripple>
+                <span aria-hidden="true">⇄</span>
+              </button>
+            </div>
+
+            <section class="text-panel output-panel" aria-labelledby="targetTitle">
+              <div class="panel-topbar">
+                <div>
+                  <h3 id="targetTitle">Translation</h3>
+                  <span class="detected-badge accent">Polished output</span>
+                </div>
+                <label class="language-label" for="targetLanguage">
+                  <span class="sr-only">Target language</span>
+                  <select id="targetLanguage" class="premium-select" aria-label="Target language"></select>
+                </label>
+              </div>
+
+              <textarea id="outputText" class="translation-textarea output" aria-label="Translated text" placeholder="Your translation will appear here…" rows="9" readonly></textarea>
+
+              <div class="panel-footer">
+                <span id="providerBadge" class="provider-badge">Service layer: MyMemory</span>
+                <div class="mini-actions">
+                  <button id="favoriteCurrent" class="icon-button small" type="button" aria-label="Favorite current translation" data-ripple>♡</button>
+                  <button id="speakOutput" class="icon-button small" type="button" aria-label="Speak translated text" data-ripple>🔊</button>
+                  <button id="copyButton" class="icon-button small" type="button" aria-label="Copy translated text" data-ripple>⧉</button>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <div class="primary-action-row">
+            <p class="shortcut-hint">Press <kbd>Ctrl</kbd> + <kbd>Enter</kbd> to translate.</p>
+            <button id="translateButton" class="primary-button" type="button" aria-label="Translate text" data-ripple>
+              <span class="button-label">Translate</span>
+              <span class="button-spinner" aria-hidden="true"></span>
+            </button>
+          </div>
+        </article>
+
+        <aside class="history-card glass-panel" aria-labelledby="historyTitle">
+          <div class="history-heading">
+            <div>
+              <p class="eyebrow">Local memory</p>
+              <h2 id="historyTitle">History</h2>
+            </div>
+            <button id="clearHistory" class="ghost-button danger" type="button" aria-label="Clear translation history" data-ripple>Clear</button>
+          </div>
+
+          <div class="history-tools">
+            <label class="search-field" for="historySearch">
+              <span class="sr-only">Search translation history</span>
+              <span aria-hidden="true">⌕</span>
+              <input id="historySearch" type="search" placeholder="Search history…" autocomplete="off" />
+            </label>
+            <button id="favoritesFilter" class="filter-chip" type="button" aria-pressed="false" data-ripple>Favorites</button>
+          </div>
+
+          <div id="historyEmpty" class="empty-state">
+            <span aria-hidden="true">♡</span>
+            <p>Your translations will appear here.</p>
+          </div>
+          <div id="historyList" class="history-list" aria-live="polite" aria-label="Translation history list"></div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <p>© <span id="currentYear">2026</span> Yasi Translate. Built as a static premium PWA.</p>
+    </footer>
+  </div>
+
+  <div id="toastRegion" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <div id="srStatus" class="sr-only" aria-live="assertive"></div>
+
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>
